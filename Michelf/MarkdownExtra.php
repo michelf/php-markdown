@@ -926,7 +926,6 @@ class MarkdownExtra extends \Michelf\Markdown {
 		}
 		$result .= $attr;
 
-		$link_text = $this->runSpanGamut($link_text);
 		$result .= ">$link_text</a>";
 
 		return $this->hashPart($result);
