@@ -770,7 +770,6 @@ class Markdown implements MarkdownInterface {
 			$result .=  " title=\"$title\"";
 		}
 
-		$link_text = $this->runSpanGamut($link_text);
 		$result .= ">$link_text</a>";
 
 		return $this->hashPart($result);
